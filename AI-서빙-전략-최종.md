@@ -23,7 +23,7 @@
 
 1. 처음 고민을 했던 비동기 구조 
 
-<img width="1544" height="759" alt="image" src="https://github.com/user-attachments/assets/87c9e59f-f841-42c3-b384-311ac0738de6" />
+<img alt="image" src="https://github.com/user-attachments/assets/87c9e59f-f841-42c3-b384-311ac0738de6" />
 
 [ TASK 분리 아이디어 ] 
 
@@ -42,7 +42,7 @@
 
 1. 궁금한 점 2
 
-<img width="1264" height="621" alt="image" src="https://github.com/user-attachments/assets/58f3b334-49fc-45e5-8156-1582038c3488" />
+<img alt="image" src="https://github.com/user-attachments/assets/58f3b334-49fc-45e5-8156-1582038c3488" />
 
 [ 이미지별로 TASK 생성 ]
 
@@ -57,7 +57,7 @@
 - Task 1: CPU 감정 추출 → GPU MusicGen
 - 이 Task가 CPU에서 돌아가는 동안 GPU는 아무 일도 안 함 (idle) → GPU idle 구간이 생김
 
-<img width="1259" height="725" alt="image" src="https://github.com/user-attachments/assets/cad200e9-14ff-484c-be0c-44365e9cb1f2" />
+<img alt="image" src="https://github.com/user-attachments/assets/cad200e9-14ff-484c-be0c-44365e9cb1f2" />
 
 그렇다면 워커 수를 여러 개를 두는 건 가능할까?
 
@@ -98,7 +98,7 @@ BUT
 - 즉, 각각의 성격(무거운 모델 vs 경량 모델)에 맞게 CPU/GPU를 나눠 쓰는 게 최적 전략.
 
 
-<img width="2048" height="1182" alt="image" src="https://github.com/user-attachments/assets/db9d47dc-4c17-40e4-9696-13e49bb5b05c" />
+<img alt="image" src="https://github.com/user-attachments/assets/db9d47dc-4c17-40e4-9696-13e49bb5b05c" />
 추천 구조 (Hybrid: CPU + GPU 분리, 이미지 단위 Task)
 
 1. Task 단위
@@ -127,4 +127,4 @@ BUT
 
 시스템 콜 플로우
 
-<img width="925" height="1100" alt="image" src="https://github.com/user-attachments/assets/5ddb2cbb-f1af-4e6c-8bc9-bcefcfa17b16" />
+<img alt="image" src="https://github.com/user-attachments/assets/5ddb2cbb-f1af-4e6c-8bc9-bcefcfa17b16" />
