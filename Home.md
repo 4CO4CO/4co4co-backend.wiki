@@ -14,7 +14,7 @@
 ## 기술 문서 목록
 
 ### **1. 기술 선택 보고서**  
-[📄 기술-선택-보고서.pdf](./기술_선택_보고서.pdf)  
+[📄 기술 선택 보고서.pdf](https://github.com/pyounani/4co4co-backend/raw/develop/docs/기술_선택_보고서.pdf)  
 이미지 기반 감정 음악 생성 서비스에 적합한 기술 스택을 선정한 문서입니다.  
 - **Python + FastAPI** 선택 이유: PyTorch 기반 AI 연동, 비동기 I/O 최적화, SSE 구현 용이  
 - 성능 목표: 평균 응답 1초, 10 TPS 이상, 동시 30~100명 처리  
@@ -23,7 +23,7 @@
 ---
 
 ### **2. 비동기 처리 방식 설계 및 실험**  
-[📄 비동기_처리_방식의_선택과_실험.pdf](./비동기_처리_방식의_선택과_실험.pdf)  
+[📄 비동기 처리 방식의 선택과 실험.pdf](https://github.com/pyounani/4co4co-backend/raw/develop/docs/비동기_처리_방식의_선택과_실험.pdf)  
 AI 음악 생성의 긴 처리 시간을 효율적으로 다루기 위해 비동기 구조를 실험·비교한 문서입니다.  
 - Thread: 안정적이지만 지연·확장성 한계  
 - Polling: 응답은 빠르나 큐 적체 문제  
@@ -33,7 +33,7 @@ AI 음악 생성의 긴 처리 시간을 효율적으로 다루기 위해 비동
 ---
 
 ### **3. SSE 실시간 통신 설계**  
-[📄 SSE_선택_배경_및_의사결정_과정.pdf](./SSE(Server-Sent_Events)_선택_배경_및_의사결정_과정.pdf)  
+[📄 SSE(Server-Sent Events) 선택 배경 및 의사결정 과정.pdf](https://github.com/pyounani/4co4co-backend/raw/develop/docs/SSE(Server-Sent_Events)_선택_배경_및_의사결정_과정.pdf)  
 실시간 음악 생성 상태를 사용자에게 전달하기 위해 통신 방식을 검토한 문서입니다.  
 - WebSocket: 과도한 양방향 구조 → 불필요  
 - Polling: 간단하지만 지연·트래픽 증가 문제  
@@ -43,7 +43,7 @@ AI 음악 생성의 긴 처리 시간을 효율적으로 다루기 위해 비동
 ---
 
 ### **4. MongoDB 데이터 모델링 및 최적화**  
-[📄 MongoDB_사용_및_컬렉션_설계_배경_정리.pdf](./MongoDB_사용_및_컬렉션_설계_배경_정리.pdf)  
+[📄 MongoDB 사용 및 컬렉션 설계 배경 정리.pdf](https://github.com/pyounani/4co4co-backend/raw/develop/docs/MongoDB_사용_및_컬렉션_설계_배경_정리.pdf)  
 풍등 단위 데이터 구조와 조회 중심 서비스 특성에 맞춰 MongoDB를 채택한 배경과 최적화 전략을 정리한 문서입니다.  
 - 풍등 단위 단일 컬렉션(`lanterns`) 설계로 일관성·조회 효율 확보  
 - `lantern_id` 인덱싱을 통한 조회 성능 안정화 (최악 응답 시간 10배 개선)  
@@ -52,7 +52,7 @@ AI 음악 생성의 긴 처리 시간을 효율적으로 다루기 위해 비동
 ---
 
 ### **5. AI 서빙 전략 및 최적화**  
-[📄 최종적인_백엔드_서빙_전략.pdf](./최종적인_백엔드_서빙_전략.pdf)  
+[📄 최종적인 백엔드 서빙 전략.pdf](https://github.com/pyounani/4co4co-backend/raw/develop/docs/최종적인_백엔드_서빙_전략.pdf)  
 AI 감정 분석 + 음악 생성 모델을 효율적으로 서빙하기 위한 전략을 정리한 문서입니다.  
 - 배포 환경: AWS g4dn(T4 16GB) vs RTX 4060(8GB) 비교  
 - 설계: **이미지 단위 Task (CPU→GPU 순차 실행)**  
@@ -62,7 +62,7 @@ AI 감정 분석 + 음악 생성 모델을 효율적으로 서빙하기 위한 �
 ---
 
 ### **6. 트러블슈팅 가이드**  
-[📄 팀장님_질문_WHY_SSE는_ping을_날리는데_HTTP_API와_다른_것인가.pdf](./팀장님_질문_WHY_SSE는_ping을_날리는데_HTTP_API_요청하는_것과_뭐가_다른_것인가.pdf)  
+[📄 팀장님 질문 - WHY SSE는 ping을 날리는데 HTTP API와 다른 것인가.pdf](https://github.com/pyounani/4co4co-backend/raw/develop/docs/팀장님_질문_WHY_SSE는_ping을_날리는데_HTTP_API_요청하는_것과_뭐가_다른_것인가.pdf)  
 SSE 통신 방식에 대한 내부 질의와 안정성 검증 내용을 정리한 문서입니다.  
 - Polling: 매번 핸드셰이크 → 오버헤드와 지연 발생  
 - SSE: 연결 1회 후 단방향 스트리밍, ping은 단순 keep-alive  
